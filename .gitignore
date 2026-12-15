@@ -1,0 +1,12 @@
+# Virtual environments (never commit gigabytes of installed packages)
+.venv/
+# Python compiled bytecode caches
+__pycache__/
+*.pyc
+# Local secrets and environment variables (CRITICAL security rule)
+.env
+.env.*
+# OS and Jupyter clutter
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/
