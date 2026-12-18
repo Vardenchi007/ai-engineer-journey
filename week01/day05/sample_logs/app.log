@@ -1,0 +1,4 @@
+2026-12-12 09:00:01 INFO api-server Started on port 8000
+2026-12-12 09:01:14 ERROR db-client Connection timeout after 5s
+2026-12-12 09:02:03 INFO rag-engine Loaded 1200 chunks
+2026-12-12 09:05:45 ERROR auth-mw Invalid API key rejected

@@ -10,3 +10,5 @@ __pycache__/
 .DS_Store
 Thumbs.db
 .ipynb_checkpoints/
+# Day 5 backup archives
+week01/day05/backups/*.tar.gz
